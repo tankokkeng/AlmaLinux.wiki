@@ -15,3 +15,5 @@ lvextend -r -l +100%FREE /dev/mapper/almalinux-opt
 * Save the updated /etc/ssh/sshd_config file
 * service sshd restart
 
+# Install and Configure Ansible on AlmaLinux
+[Install Guide](https://www.liquidweb.com/blog/install-ansible-almalinux/)
