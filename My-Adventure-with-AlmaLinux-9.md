@@ -1,7 +1,7 @@
 # Setting Static IP Address
 
 * nmtui
-* nmcli connection down ens160 && nmcli connection up ens160
+* nmcli connection down enp1s0 && nmcli connection up enp1s0
 
 # Update
 yum clean all -y 
