@@ -11,10 +11,10 @@ yum update -y
 lvextend -r -l +100%FREE /dev/mapper/almalinux-opt 
 
 # Configure Linux Firewall
-* # firewall-cmd --permanent --add-port=3000/tcp
-* success
-* # firewall-cmd --reload
-* success
+* firewall-cmd --permanent --add-port=3000/tcp
+success
+* firewall-cmd --reload
+success
 
 # Enable root login
 * vi /etc/ssh/sshd_config
