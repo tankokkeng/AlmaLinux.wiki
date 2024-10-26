@@ -17,6 +17,6 @@ lvextend -r -l +100%FREE /dev/mapper/almalinux-opt
 * service sshd restart
 
 # Install and Configure Ansible on AlmaLinux
-[Install Guide](https://www.liquidweb.com/blog/install-ansible-almalinux/)
-[Install Semaphore, Ansible GUI](https://docs.semaphoreui.com/administration-guide/installation/#package-manager)
+1. * [Install Guide](https://www.liquidweb.com/blog/install-ansible-almalinux/)
+1. * [Install Semaphore, Ansible GUI](https://docs.semaphoreui.com/administration-guide/installation/#package-manager)
 
